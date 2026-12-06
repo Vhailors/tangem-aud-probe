@@ -3,9 +3,14 @@
  "client_name": "aud-probe",
  "token_endpoint_auth_method": "private_key_jwt",
  "grant_types": [
-  "client_credentials"
+  "client_credentials",
+  "urn:ietf:params:oauth:grant-type:device_code",
+  "refresh_token",
+  "authorization_code"
  ],
- "response_types": [],
+ "response_types": [
+  "code"
+ ],
  "jwks": {
   "keys": [
    {
@@ -17,5 +22,9 @@
     "e": "AQAB"
    }
   ]
- }
+ },
+ "redirect_uris": [
+  "http://127.0.0.1:8787/oauth/callback",
+  "http://localhost:8787/oauth/callback"
+ ]
 }
