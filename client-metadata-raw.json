@@ -1,0 +1,21 @@
+{
+ "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-aud-probe/main/client-metadata.json",
+ "client_name": "aud-probe",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "jwks": {
+  "keys": [
+   {
+    "kty": "RSA",
+    "use": "sig",
+    "alg": "RS256",
+    "kid": "k1",
+    "n": "r95CJxt4P_0gO3I4hUuuhA7BvIONXW7sJ9uY07r9K8sF8GMUoWPbZCr7zwP3W3eUL2MiisJmcHVMaVBHI1SuJG3_BtWXqTZXR27pTv9EeasOVth1DRFI4UXmXVZHEiYWjtwgykXB7vZzU1e09rHeFDg3OYYHMB_RPd-nOW3FIkIXv8_fdqUOR2IeLr5xFnEzRoPw6NfYdwYuuz76hJnI7Cd_bCAoFWvmNh_p4tghlzU5MXYGDqXHZA7s4WYWRiackv5aNG9OBpdBy62mzNbEHOQrGNXPOPj7hxCHyfK_Aj1_3lKWNaOwcvZS4dT2hHC9wx6oQAnBkgWIdgG21gdbRQ",
+    "e": "AQAB"
+   }
+  ]
+ }
+}
